@@ -1,6 +1,6 @@
 # Olá, eu sou o Lucas 👋
 
-Desenvolvedor de Software na CHB e estudante de Ciência da Computação no Uni-FACEF.
+Desenvolvedor de Software na CHB e graduado em Ciência da Computação.
 
 **Tecnologias:** C# · Java · JavaScript · Python · SQL · Node.js · Electron · SQLite · GeneXus
 
