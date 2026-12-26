@@ -1,12 +1,15 @@
-<img align='right' src="https://github-readme-stats.vercel.app/api?username=luchamas&show_icons=true&title_color=ffff&text_color=fffff0&icon_color=ffff00&bg_color=130040&cache_seconds=2300">
+# Olá, eu sou o Lucas 👋
 
-### 👋 Bem vindo ao meu perfil
+Desenvolvedor de Software na CHB e estudante de Ciência da Computação no Uni-FACEF.
 
-<hr>
+**Tecnologias:** C# · Java · JavaScript · Python · SQL · Node.js · Electron · SQLite · GeneXus
 
-- 🙋‍♂️ Me chamo Lucas Macedo Abrahão
-- 📖 Cursando Ciência da Computação na **UNIFACEF**<br/>
-- 🖥️ Proficiência em JavaScript, HTML, CSS e SQL
-- 📫 Meu E-Mail: lucasmabrahao10@gmail.com
+## Projetos
 
+- **GX Tools:** converte telas GeneXus legadas para o padrão K2B Tools
+- **L.O. Solutions:** ERP web para micro e pequenas empresas (TCC)
+- **[TerrariumManager](https://github.com/Luchamas/TerrariumManager):** app de desktop (Electron e SQLite) para controlar estoque, vendas e clientes de terrários, com catálogo em PDF
 
+## Contato
+
+[LinkedIn](https://linkedin.com/in/lucasmabrahao) · [E-mail](mailto:lucasmabrahao10@gmail.com)
